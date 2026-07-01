@@ -1,0 +1,18 @@
+{
+  "name": "ola-cruise-themed-packages-marketplace",
+  "owner": {
+    "name": "craftwave"
+  },
+  "metadata": {
+    "description": "Themed Cruise Packages 的 Claude Code 插件市场，由CruiseSkillBridge 发布。",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "ola-cruise-themed-packages",
+      "source": "./plugins/ola-cruise-themed-packages",
+      "description": "Discover themed cruise packages that cater to specific interests such as culinary adventures or wellness retreats. Perfect for niche travelers.",
+      "version": "0.1.0"
+    }
+  ]
+}
